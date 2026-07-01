@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESTHER.EXE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="bgm" loop>
+    <source src="Sleep Token - Mine - Instrumental (SPOTISAVER).mp3" type="audio/mpeg">
+  </audio>
+
+  <section id="startPage" class="page start-page">
+    <div class="start-card">
+      <p class="system-text">SYSTEM BOOTING...</p>
+      <h1>ESTHER.EXE</h1>
+      <h2>Captain Mademoiselle<br>Signorina Little Patootie</h2>
+      <p class="version">Version 21.0 • Level 21 Unlocked 🎮</p>
+      <p class="subtitle">A birthday quest made for Esther Ronra Shimray</p>
+      <button id="startBtn">▶ PRESS START</button>
+      <p class="tiny">Warning: contains cuteness, chaos, and goldfish memory.</p>
+    </div>
+  </section>
+
+  <section id="birthdayPage" class="page birthday-page hidden-page">
+    <button id="musicBtn">Pause Music ⏸</button>
+
+    <header class="hero">
+      <p class="badge">LEVEL 21 UNLOCKED 🎂</p>
+      <h1>Happy 21st Birthday,<br><span>Esther Ronra Shimray</span></h1>
+      <p class="intro">
+        To the creepy but cool captain, mademoiselle, signorina, little patootie,
+        who does not know though but is always right, plays games till midnight,
+        and has the memory of a goldfish.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Birthday Message 💌</h2>
+      <p>
+        Today is for celebrating the one and only Esther: chaotic, cute, funny,
+        beautiful, and somehow always correct even when nobody knows how.
+      </p>
+      <p>
+        May your 21st year be full of laughter, good memories, late-night games,
+        unexpected happiness, and moments so sweet even your goldfish memory keeps them.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Achievements Unlocked 🏆</h2>
+      <div class="achievements">
+        <div>🏆 Always Right</div>
+        <div>🎮 Midnight Gamer</div>
+        <div>🐠 Goldfish Memory</div>
+        <div>🖤 Creepy But Cool</div>
+        <div>👑 Captain Patootie</div>
+        <div>🎂 Birthday Legend</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>6 Legendary Photos 📸</h2>
+      <div class="photo-grid">
+    <div class="photo"><img src="esther12 copy.jpg" alt=""></div>
+    <div class="photo"><img src="esther17 copy.jpg" alt=""></div>
+    <div class="photo"><img src="estherok copy.jpg" alt=""></div>
+    <div class="photo"><img src="estherok copy1.jpg" alt=""></div>
+    <div class="photo"><img src="1.jpeg" alt=""></div>
+    <div class="photo"><img src="2.jpeg" alt=""></div>
+    </div>
+    </section>
+
+    <section class="card mini-game">
+      <h2>Goldfish Memory Test 🐠</h2>
+      <p id="memoryText">Click the button to check Esther's memory status.</p>
+      <button onclick="memoryGame()">Test Memory</button>
+    </section>
+
+    <section class="card surprise">
+      <h2>Secret Birthday Button 🎁</h2>
+      <button onclick="showSurprise()">Unlock Surprise</button>
+      <div id="surpriseBox" class="hidden">
+        <h2>Congratulations!</h2>
+        <p>You have successfully survived 21 years of absolute chaos.</p>
+        <h3>Happy Birthday, Captain Patootie! ❤️</h3>
+      </div>
+    </section>
+
+    <footer>Made with chaos, glitter, and questionable memory storage ✨</footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

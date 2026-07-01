@@ -1,0 +1,269 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #34293b;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: #12051f;
+}
+
+.page {
+  min-height: 100vh;
+  width: 100%;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.start-page {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(circle at top, #3b1f62, #12051f 65%);
+  color: white;
+}
+
+.start-card {
+  width: min(740px, 95%);
+  padding: 45px 28px;
+  text-align: center;
+  border-radius: 30px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.22);
+  box-shadow: 0 0 55px rgba(255,120,200,0.22);
+  backdrop-filter: blur(12px);
+}
+
+.system-text {
+  letter-spacing: 4px;
+  color: #ffc2e6;
+  margin-bottom: 16px;
+}
+
+.start-card h1 {
+  font-size: clamp(3rem, 10vw, 7rem);
+  text-shadow: 0 0 25px #ff7bc8;
+}
+
+.start-card h2 {
+  margin: 18px 0;
+  line-height: 1.5;
+  font-size: clamp(1.2rem, 4vw, 2rem);
+}
+
+.version {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff6fb1, #8f72ff);
+  font-weight: 900;
+  margin: 12px 0;
+}
+
+.subtitle, .tiny {
+  opacity: 0.82;
+  margin-top: 14px;
+}
+
+button {
+  border: none;
+  padding: 15px 25px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff6fb1, #8f72ff);
+  color: white;
+  font-size: 1rem;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(143,114,255,0.25);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(143,114,255,0.35);
+}
+
+#startBtn {
+  margin-top: 28px;
+  background: white;
+  color: #5b2cff;
+  box-shadow: 0 0 30px rgba(255,255,255,0.45);
+}
+
+.fade-out {
+  opacity: 0;
+  transform: scale(1.04);
+  pointer-events: none;
+}
+
+.hidden-page {
+  display: none;
+  opacity: 0;
+  transform: translateY(25px);
+}
+
+.show-page {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.birthday-page {
+  background: linear-gradient(135deg, #fff1f8, #eaf4ff, #fff8df);
+  padding-bottom: 20px;
+}
+
+#musicBtn {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 20;
+}
+
+.hero {
+  min-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+  padding: 80px 20px 40px;
+}
+
+.badge {
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  font-weight: 900;
+}
+
+.hero h1 {
+  font-size: clamp(2.7rem, 8vw, 6.5rem);
+  line-height: 1;
+}
+
+.hero span {
+  background: linear-gradient(90deg, #ff62ac, #8f72ff, #ffb347);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.intro {
+  max-width: 900px;
+  line-height: 1.8;
+  font-size: clamp(1rem, 2.4vw, 1.3rem);
+  padding: 22px;
+  border-radius: 24px;
+  background: rgba(255,255,255,0.72);
+  border: 2px dashed #ff98ca;
+}
+
+.card {
+  width: min(1050px, 92%);
+  margin: 35px auto;
+  padding: 32px;
+  border-radius: 30px;
+  background: rgba(255,255,255,0.78);
+  box-shadow: 0 18px 38px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  margin-bottom: 18px;
+  color: #7b4dff;
+}
+
+.card p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.achievements {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.achievements div {
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  font-weight: 900;
+  background: linear-gradient(135deg, #ffe2f1, #e9ddff);
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.photo {
+  aspect-ratio: 1 / 1;
+  border-radius: 24px;
+  border: 3px dashed #ff94c8;
+  background: linear-gradient(135deg, #ffe1f1, #e7ddff);
+  overflow: hidden;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 21px;
+}
+
+.note {
+  opacity: 0.7;
+  margin-top: 14px;
+}
+
+.hidden {
+  display: none;
+}
+
+#surpriseBox {
+  margin-top: 22px;
+  padding: 24px;
+  border-radius: 24px;
+  background: #fff0fa;
+  border: 2px solid #ff94c8;
+}
+
+footer {
+  padding: 35px;
+  text-align: center;
+  font-weight: 800;
+  opacity: 0.75;
+}
+
+@media (max-width: 720px) {
+  .photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 430px) {
+  .photo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #musicBtn {
+    right: 10px;
+    bottom: 10px;
+    padding: 12px 18px;
+    font-size: 0.9rem;
+  }
+}
